@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic Tree - OneNote Desktop</title>
+  <link rel="stylesheet" href="treeStyle.css">
+  <base href="./">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📊 Topic Roadmap</h1>
+      <div class="header-actions">
+        <button class="btn btn-primary" id="addRootBtn" title="Add Root Topic">+ Add Topic</button>
+        <button class="btn btn-secondary" id="expandAllBtn" title="Expand All">⊞ Expand</button>
+        <button class="btn btn-secondary" id="collapseAllBtn" title="Collapse All">⊟ Collapse</button>
+        <button class="close" id="closeBtn" title="Close">&times;</button>
+      </div>
+    </div>
+    
+    <div class="tree-container" id="treeContainer">
+      <div class="empty-state" id="emptyState">
+        <p>🌳 No topics yet!</p>
+        <p>Click "Add Topic" to create your first topic.</p>
+      </div>
+      <div class="tree" id="tree"></div>
+    </div>
+  </div>
+
+  <!-- Context Menu -->
+  <div class="context-menu" id="contextMenu">
+    <div class="context-menu-item" data-action="add">➕ Add Subtopic</div>
+    <div class="context-menu-item" data-action="edit">✏️ Edit</div>
+    <div class="context-menu-item" data-action="delete">🗑️ Delete</div>
+  </div>
+
+  <!-- Edit Modal -->
+  <div class="modal" id="editModal">
+    <div class="modal-content">
+      <h3 id="modalTitle">Add Topic</h3>
+      <input type="text" id="topicInput" placeholder="Enter topic name..." maxlength="100">
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="cancelBtn">Cancel</button>
+        <button class="btn btn-primary" id="saveBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Initialize the tree when DOM is loaded
+    document.addEventListener('DOMContentLoaded', () => {
+      window.treeAPI.initTree();
+    });
+  </script>
+</body>
+</html>
+

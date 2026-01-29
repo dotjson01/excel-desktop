@@ -1,0 +1,147 @@
+@font-face {
+  font-family: ubuntu;
+  src: url(Ubuntu-Regular.ttf);
+}
+
+/* Dark theme (default) */
+:root {
+  --gh-bg: #0d1117;
+  --gh-inline: #2f333a;
+  --gh-code-bg: #161b22;
+  --gh-link-text: #58a6ff;
+  --gh-text: #c9cbcc;
+  --gh-code-text: #f0f6fc;
+  --gh-strong: #a855f7;
+  --gh-mark-bg: #2f333a;
+  --gh-mark-text: #e5e7eb;
+  --gh-hr: #30363d;
+  --gh-btn-bg: #238636;
+  --gh-btn-hover: #2ea043;
+}
+
+/* Light theme */
+body.light-mode {
+  --gh-bg: #ffffff;
+  --gh-inline: #f3f4f6;
+  --gh-code-bg: #f6f8fa;
+  --gh-link-text: #0969da;
+  --gh-text: #1f2328;
+  --gh-code-text: #24292f;
+  --gh-strong: #7c3aed;
+  --gh-mark-bg: #ddf4ff;
+  --gh-mark-text: #0969da;
+  --gh-hr: #d0d7de;
+  --gh-btn-bg: #2da44e;
+  --gh-btn-hover: #218838;
+}
+
+body {
+  padding-left: 10px;
+  padding-right: 10px;
+  overflow-x: hidden;
+  background-color: var(--gh-bg);
+  color: var(--gh-text);
+  line-height: 1.5;
+  font-size: 0.9em;
+  font-family: 'ubuntu';
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.header div {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* height: 4em;
+  width: 4em; */
+}
+a {
+  text-decoration: none;
+  color: var(--gh-link-text);
+}
+button {
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--gh-text);
+  background-color: var(--gh-inline);
+  border: 0;
+  border-radius: 8px;
+}
+button.close {
+  font-family: monospace;
+  font-size: 3em;
+  padding: 0px 9px;
+}
+button:hover {
+  color: white;
+  background-color: darkorchid;
+}
+
+mark {
+  font-family: monospace;
+  background-color: var(--gh-mark-bg);
+  color: var(--gh-mark-text);
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+code {
+  font-family: monospace;
+  background-color: var(--gh-code-bg);
+  color: var(--gh-code-text);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+p.code {
+  background-color: var(--gh-code-bg);
+  color: var(--gh-code-text);
+  padding: 10px;
+  border-radius: 10px;
+  font-family: monospace;
+}
+
+ol {
+  line-height: 2;
+}
+
+ul {
+  line-height: 2;
+}
+
+strong {
+  color: var(--gh-strong);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--gh-hr);
+  margin: 16px 0;
+}
+
+.tooltip {
+  visibility: hidden;
+  font-family: monospace;
+  background-color: var(--gh-inline);
+  color: var(--gh-text);
+  padding: 2px 5px;
+  margin-top: 18px;
+  margin-left: -60px;
+  border-radius: 5px;
+  position: absolute;
+  z-index: 1;
+}
+
+a:hover .tooltip {
+  visibility: visible;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  accent-color: var(--gh-link-text);
+}

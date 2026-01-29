@@ -1,0 +1,34 @@
+name: excel-desktop-sahil
+version: '1.0.0'
+summary: Excel Desktop Client for Linux
+description: |
+  Microsoft Excel Online wrapped in Electron for Linux desktop.
+  Features include Topic Roadmap, Dark/Light Mode, and system tray integration.
+grade: stable
+confinement: strict
+base: core22
+
+apps:
+  excel-desktop-sahil:
+    command: excel-desktop
+    extensions: [gnome]
+    plugs:
+      - home
+      - network
+      - network-bind
+      - desktop
+      - desktop-legacy
+      - x11
+      - unity7
+      - browser-support
+      - gsettings
+      - audio-playback
+      - opengl
+
+parts:
+  excel-desktop:
+    plugin: dump
+    source: dist/linux-unpacked/
+    stage-packages:
+      - libnspr4
+      - libnss3

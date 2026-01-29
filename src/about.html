@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Excel Desktop</title>
+  <link rel="stylesheet" href="style.css">
+  <base href="./">
+  <script>
+    window.electron.setAboutWindowState()
+  </script>
+</head>
+
+<body>
+  <div class="header">
+    <h1>Excel Desktop
+      <script>window.electron.writeVer()</script>
+    </h1>
+    <div>
+      <button class="close" id="xBtn" onclick="window.electron.closeAbout()">&times;</button>
+    </div>
+  </div>
+
+  <input type="checkbox" name="aboutToggle" id="aboutToggle" onclick="window.electron.toggleAboutWindowState()">
+  <label for="aboutToggle" style="cursor:pointer;">Show this message at
+    startup</label>
+
+  <p>Microsoft Excel desktop app for Linux.</p>
+  <p>For source code and more information please visit the
+    <a href="https://github.com/dotjson01/excel-desktop" rel="noreferrer noopener" target="_blank">
+      GitHub
+      <span class="tooltip">
+        https://github.com/dotjson01/excel-desktop
+      </span>
+    </a> repo.
+  </p>
+  <p><strong>Maintained by:</strong> <a href="https://github.com/dotjson01" rel="noreferrer noopener" target="_blank">dotjson01 (Sahil Ali)</a></p>
+  <p>This app does not modify or use any direct code from
+    <a href="https://www.office.com/launch/excel" rel="noreferrer noopener" target="_blank">
+      Microsoft Excel<span class="tooltip">https://www.office.com/launch/excel</span>
+    </a>. Just uses
+    <a href="https://github.com/electron/electron" rel="noreferrer noopener" target="_blank">
+      Electron
+      <span class="tooltip">https://github.com/electron/electron</span>
+    </a> to open a browser window, and serve it as a
+    desktop application.
+  </p>
+
+  <hr>
+
+  <h2>What's new in version
+    <script>window.electron.writeVer()</script>?
+  </h2>
+  <ul>
+    <li><strong>🚀 Initial Release</strong> - Microsoft Excel Online wrapped as a Linux desktop app!</li>
+    <li><strong>🌓 Dark/Light Mode Toggle</strong> - Switch between dark and light themes via <mark>View → Dark Mode</mark> in the menu bar.</li>
+    <li><strong>🗺️ Topic Roadmap</strong> - Organize topics and subtopics in a hierarchical tree view. Press <mark>Ctrl+Shift+T</mark> or access via Menu → Tools → Topic Roadmap.</li>
+    <li>Created by <a href="https://github.com/dotjson01" rel="noreferrer noopener" target="_blank">dotjson01 (Sahil Ali)</a></li>
+    <li>Available as <code>.deb</code>, <code>.AppImage</code>, and <code>.snap</code> packages</li>
+  </ul>
+
+  <ol>
+    <li>
+      <strong>System tray</strong> integration with minimize to tray support.
+    </li>
+    <li>
+      <strong>MenuBar</strong> at the top with navigation controls. Press <mark>Alt</mark> to show/hide.
+    </li>
+    <li>
+      <strong>Forward/Back</strong> navigation buttons in the menu.
+    </li>
+    <li>
+      Navigate to <strong>Excel Homepage</strong> to see all your spreadsheets.
+    </li>
+    <li>
+      <strong>App Reset</strong> options under <mark>Help</mark> menu:
+      <ul>
+        <li>
+          <strong>Soft Reset</strong> - Reset app defaults without deleting history/logins.
+        </li>
+        <li>
+          <strong>Hard Reset</strong> - Wipe everything and reset to defaults.
+        </li>
+      </ul>
+    </li>
+    <li>
+      <strong>Report an Issue</strong> - Opens GitHub issues in your browser.
+    </li>
+  </ol>
+
+  <hr>
+
+  <h2>FAQ</h2>
+  <strong>Q</strong>: What if I am stuck on some other page, and cannot return
+  to my spreadsheets?
+  <br>
+  <strong>A</strong>: Go to app menubar <mark>Navigate</mark> \>
+  <mark>Forward</mark> or <mark>Backward</mark> or <mark>Excel Home</mark>
+  <br><br>
+
+  <strong>Q</strong>: I can't see the app menubar at the top. What do I do?
+  <br>
+  <strong>A</strong>: Press <mark>Alt</mark> to show/hide menubar. If you wish
+  to make menu visible at all times, toggle the <mark>Auto-hide MenuBar</mark>
+  option in the <mark>Settings</mark> menu option.
+  <br><br>
+
+  <strong>Q</strong>: The app is behaving in an unexpected manner. What do I do?
+  <br>
+  <strong>A</strong>: Try to reset the local app settings from the
+  <mark>Help</mark> menu. Should just help to reset any corrupted configs, or
+  local cache. If this does not work, try to delete the config folders manually
+  (steps given below). If this too does not help, please open a new issue on
+  <a href="https://github.com/dotjson01/excel-desktop/issues/new/choose" rel="noreferrer noopener" target="_blank">
+    GitHub
+    <span class="tooltip">
+      https://github.com/dotjson01/excel-desktop/issues/new/choose
+    </span>
+  </a>.
+
+  <hr>
+  <h2>Manually resetting the app</h2>
+  <p>Clearing the local settings only</p>
+  <p>If you installed the app using the <mark>.deb</mark> package, or are using
+    the <mark>AppImage</mark>:
+  </p>
+  <ol>
+    <li>Close the app.</li>
+    <li>Go to <mark>/home/\<user\>/.config/excel-desktop</mark> or
+      <mark>/home/\<user\>/.config/Excel Desktop</mark>.
+    </li>
+    <li>Delete the <mark>config.json</mark> file.</li>
+    <li>Restart the app.</li>
+  </ol>
+
+  OR
+
+  <p>If you are using <mark>.snap</mark>, i.e. you used <mark>sudo snap install
+      excel-desktop-sahil</mark> or used the Ubuntu App Store to install the app:
+  </p>
+  <ol>
+    <li>Close the app.</li>
+    <li>Go to <mark>/home/\<user\>/snap/excel-desktop-sahil/current/.config/Excel Desktop/</mark>.</li>
+    <li>Delete the <mark>config.json</mark> file.</li>
+    <li>Restart the app.</li>
+  </ol>
+
+  <p> For clearing local history, cache and login session:</p>
+  <ol>
+    <li>Close the app</li>
+    <li>Delete the entire folder mentioned in **Step 2** above.</li>
+    <li>Restart the app.</li>
+  </ol>
+
+  <hr>
+  <h2>Known bugs</h2>
+  <ul id="bugs">
+    <li>
+      Minimize to tray not working properly in Fedora 38 (Gnome).
+    </li>
+    <li>
+      Close to tray functionality not working exactly as intended. Disabled for
+      now.
+    </li>
+    <li>
+      Let me know.
+      <a href="https://github.com/dotjson01/excel-desktop/issues/new/choose" rel="noreferrer noopener"
+        target="_blank">
+        GitHub Issues
+        <span class="tooltip">
+          https://github.com/dotjson01/excel-desktop/issues/new/choose
+        </span>
+      </a>
+    </li>
+  </ul>
+
+  <hr>
+  <h2>TO DO:</h2>
+  <ol>
+    <li>
+      Implement 'Close to Tray'. Only have
+      placeholders at the moment, doesn't do anything. It's not an error.
+    </li>
+    <li>
+      Make about popup center itself inside the main window.
+    </li>
+  </ol>
+
+</body>
+
+</html>
