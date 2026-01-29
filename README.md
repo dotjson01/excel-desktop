@@ -10,8 +10,8 @@ ___
 
 ## Features
 - 📊 **Microsoft Excel Online** - Full Excel web app experience as a desktop application
-- 🗺️ **Topic Roadmap** - Organize topics and subtopics in a hierarchical tree view (Ctrl+Shift+T)
-- 🌓 **Dark/Light Mode** - Toggle between dark and light themes
+<!-- - 🗺️ **Topic Roadmap** - Organize topics and subtopics in a hierarchical tree view (Ctrl+Shift+T)
+- 🌓 **Dark/Light Mode** - Toggle between dark and light themes -->
 - 📌 **System Tray** - Minimize to tray for quick access
 - 🎨 **Native Desktop Experience** - Full desktop app with menubar, keyboard shortcuts
 - 🔄 **Easy Installation** - Available as `.deb`, `.AppImage`, and `.snap` packages
