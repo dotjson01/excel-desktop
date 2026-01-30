@@ -62,7 +62,7 @@
       "packageCategory": "Office;Spreadsheet;Finance",
       "description": "Microsoft Excel Desktop Client for Linux",
       "synopsis": "Excel Desktop Client",
-      "icon": "./assets/icon.icns",
+      "icon": "assets/icon.png",
       "target": [
         "dir",
         "snap",
