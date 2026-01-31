@@ -1,7 +1,7 @@
 {
   "name": "excel-desktop-sahil",
   "productName": "Excel Desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Microsoft Excel Desktop Client for Linux",
   "productDescription": "Microsoft Excel Online wrapped in Electron for Linux",
   "main": "lib/",
